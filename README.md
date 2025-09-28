@@ -1,2 +1,1 @@
-# prepcourse-henry
-este es un reporsitorio de prueba del modulo 2 de prepcouser henry
+este proyecto es una prueba de como crear un repositorio y colonarlo esde github a mi escritorio local 
